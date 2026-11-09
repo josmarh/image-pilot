@@ -297,7 +297,7 @@ $(function () {
 
         $('#emptyState').removeClass('d-none');
 
-        hideError();
+        // hideError();
 
         renderSelectedFiles();
     }

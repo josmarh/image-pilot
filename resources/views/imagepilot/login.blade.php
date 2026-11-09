@@ -72,7 +72,3 @@
     </div>
 </div>
 @endsection
-
-@push('scripts')
-    @vite('resources/js/imagepilot/auth.js')
-@endpush
